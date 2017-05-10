@@ -28,8 +28,9 @@ To configure this text, perform the following steps:
     .constant('companyName', '<Your studio name here>');
 })();
 ```
-3. Save the file.
-4. Build the UI.
+3. Edit the value `'<Your studio name here>'` to include your desired text. Be sure not to forget the single quotes.
+4. Save the file.
+5. Build the UI.
 
 ## Configuring the Content of the Waiver Screen
 Our system allows for martial arts studios to customize the content of the waiver screen during registration. To do so perform the following steps:
