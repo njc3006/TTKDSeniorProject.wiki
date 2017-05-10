@@ -6,4 +6,4 @@ This wiki will demonstrate how to perform the following:
 1. [[Building the System]]
 2. [[Installing the System]]
 3. [[Running the System]]
-4. [[Configuration]]
+4. [[Configuring the System]]
