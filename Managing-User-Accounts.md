@@ -21,3 +21,8 @@ To create a new user, click on the "Create User" button and the modal below will
 ![](http://i.imgur.com/R9FLxWx.png)
 
 Enter all information, and then click submit and the new user will show up in the table of users.
+
+## Editing an Existing User Account
+The system allows admins to change the following information about an existing user account: username and whether or not the user is an admin. However, if you are editing your own account, you can only change your username.
+![](http://i.imgur.com/042E5vl.png)
+![](http://i.imgur.com/g0LRQvB.png)
