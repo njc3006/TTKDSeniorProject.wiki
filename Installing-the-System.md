@@ -12,3 +12,6 @@ Perform the following steps to install our system, perform the following steps:
 
 5. You may see a prompt like the one below to give the system firewall access. If you see the prompt, be sure to click the "Allow access" button to give the system firewall access.
 ![](http://i.imgur.com/ZRFl9ce.png)
+
+6. Once these five steps have been performed, you can verify that the system was successfully installed by opening Google Chrome and entering the url `https://localhost:3000/ui/index.html` in the top bar. If successful, a web page should load that looks like the following:
+![](http://i.imgur.com/VizL4FA.png)
