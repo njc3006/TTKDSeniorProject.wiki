@@ -1,6 +1,6 @@
 Our system was designed from the ground up to be easily deployable and self-contained on a Windows-based machine. We include pre-packaged releases to make deployment on your machine easy and convenient. We highly recommend using our pre-packaged zip file to install the system
 
-# Installing the System From a Pre-packaged Release
+## Installing the System From a Pre-packaged Release
 Perform the following steps to install our system, perform the following steps:
 1. Download a file called `ttkd-no-data.zip`. This file can be found in our [Latest Release](https://github.com/njc3006/TTKDSeniorProject/releases/tag/11).
 
@@ -15,3 +15,8 @@ Perform the following steps to install our system, perform the following steps:
 
 6. Once these five steps have been performed, you can verify that the system was successfully installed by opening Google Chrome and entering the url `https://localhost:3000/ui/index.html` in the top bar. If successful, a web page should load that looks like the following:
 ![](http://i.imgur.com/VizL4FA.png)
+
+Once the page loads you can log in with the default credentials created when the database is. These are:
+* Username: admin; Password: admin
+* Username: instruct; Password: admin
+
