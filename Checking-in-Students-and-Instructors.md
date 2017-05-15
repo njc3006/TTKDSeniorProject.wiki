@@ -1,5 +1,15 @@
 **Note:** This article assumes you've already set up the system.
 
+## Setting the Current Program
+If you have multiple programs, you will want to select which program is currently occurring. Either logged in or not, you can select the current program by clicking the "Change Program" button:
+![](http://i.imgur.com/75CfIM7.png)
+![](http://i.imgur.com/9d5inVl.png)
+
+Once you do so you will see the following modal:
+![](http://i.imgur.com/TDgzV9Z.png)
+
+Simply click on the program you want students to check into, and then the rest of the system will adjust accordingly.
+
 ## Accessing the Check-in Page
 ### Accessing the Student Check-in Page
 This page was designed for easy use by non-instructor students. This can easily be accessed from the home page when you are not logged in.
