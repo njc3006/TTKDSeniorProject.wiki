@@ -29,3 +29,14 @@ When on the the check-in screen, simply click on a picture (ideally the one corr
 
 If the picture is correct, click the "Yes" button and you will be checked in. Then a green check mark will show up the person's picture like so:
 ![](http://i.imgur.com/xVTComu.png)
+
+### Using the Instructor Check-in Page
+To reiterate, the instructor check-in page looks like this:
+![](http://i.imgur.com/gQlYTpJ.png)
+
+To navigate to a Student's info page instead of checking them in, simply click on the view button then click on the student you're interested in. You can do the exact same workflow for editing a student by clicking edit and then the student's picture.
+
+If you want to undo a check-in, simply click on a picture with a check mark on it, and the check-in will be undone.
+
+To check in an instructor, scroll to the bottom of the page and you will a section for instructors:
+![](http://i.imgur.com/Lf0BQ1w.png)
