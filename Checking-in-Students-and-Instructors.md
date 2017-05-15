@@ -1,6 +1,6 @@
 **Note:** This article assumes you've already set up the system.
 
-## Accessing the Checkin Page
+## Accessing the Check-in Page
 ### Accessing the Student Check-in Page
 This page was designed for easy use by non-instructor students. This can easily be accessed from the home page when you are not logged in.
 
@@ -20,4 +20,12 @@ The instructor check-in page looks like this:
 ![](http://i.imgur.com/gQlYTpJ.png)
 
 
-## Using the Checkin Page
+## Using the Check-in Page
+### Using the Student Check-in Page
+The Student Check-in Page is very simple and was designed to be used by people ages 3 and up.
+
+When on the the check-in screen, simply click on a picture (ideally the one corresponding to your face) and you will see this modal:
+![](http://i.imgur.com/SFuBx7W.png)
+
+If the picture is correct, click the "Yes" button and you will be checked in. Then a green check mark will show up the person's picture like so:
+![](http://i.imgur.com/xVTComu.png)
