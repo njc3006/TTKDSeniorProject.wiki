@@ -24,16 +24,26 @@ Installing Bower is almost exactly the same process as installing Gulp above. Pe
 1. Open a CMD prompt (Depending on how you installed Node.JS, you may need to run as an administrator).
 2. Enter the following command: `npm install -g bower`
 
+## Installing Python Modules
+To install python dependencies, `cd` into the `ttkd_api` folder and run `pip install -r requirements.txt`.
 
-# Building the UI
-With all these tools installed, we can build our user interface for use in deployment.
+# Deployment
+With all these tools installed, we can build a deployment.
 
-**IMPORTANT: Make sure any necessary configuration files have been created and saved (as per [[Configuring the System]]) before proceeding with the build process.**
+To build a release for the project, setup a unix-like environment with the following dependencies installed (In addition to the dependencies needed to build the project):
 
-In order to create a built UI, the following steps must be performed:
-1. Open a CMD prompt. 
-2. Run the command: `cd <installation directory of the system>\ttkd_ui`
-3. Run the command: `npm install`
-4. Run the command: `bower install`
-5. TODO: create gulp command to package everything up
-6. The output of the previous command will be in the `TODO: directory` folder 
+- unzip
+- zip
+
+The easiest way to do this is to first [download and install Git Bash](https://git-scm.com/downloads). Then, install [GNU on Windows](https://github.com/bmatzelle/gow/wiki).
+
+Then, issue the following commands:
+
+```
+cd scripts
+./build-release.sh
+```
+
+- If you would like to start with a specific data set, export your data using `python manage.py dumpdata > data.json`, then put `data.json` in the root project directory.
+  - Alternatively, you can run the `scripts/import_json.py` script prior to building a release to preconfigure your data.
+- If you change the requirements.txt of this project, you will need to extract `scripts/python-dist.zip`, copy and paste your python libraries you added into `python-dist/python-X.X.X-embed-amd64/Lib/site-packages`, and re-zip `python-X.X.X-embed-amd64`.
