@@ -1,13 +1,15 @@
 The Student Management System can be configured in two primary ways: by modifying the brand displayed in the navbar and changing the text that's displayed on the waiver screen during registration.
 
-Both of these sets of instructions assume you have already cloned the repository, so pleasure ensure that you have cloned the repository to a directory of your choice before following these steps.
+**Note:** Both of these sets of instructions assume you have already cloned the repository, so pleasure ensure that you have cloned the repository to a directory of your choice before following these steps.
+
+**Note:** For the purposes of this article, we will refer to the folder in which the system is installed as TTKDFolder, please substitute this with whichever folder you are using when following these instructions.
 
 ## Configuring the System Brand
 The System Brand is the text that is displayed on the left-hand side of the navbar as in the screenshot below:
 ![](http://i.imgur.com/6Cuek7o.png)
 
 To configure this text, perform the following steps:
-1. Create a file called `constants.js` in the `ttkd_ui/app` folder of whichever folder the project was cloned into.
+1. Create a file called `constants.js` in the `TTKDFolder/ttkd_ui/app` folder.
 2. Open the file using any text editing software of your choice (e.g Notepad) and paste the following contents:
 ```js
 /*
@@ -30,7 +32,12 @@ To configure this text, perform the following steps:
 ```
 3. Edit the value `'<Your studio name here>'` to include your desired text. Be sure not to forget the single quotes.
 4. Save the file.
-5. Build the UI.
+5. Build the UI (See [[Building the System]]).
+6. Once the process is complete, the newly built ui will be in the `TTKDFolder/ttkd_ui/dist` folder.
+7. Inside your `TTKDFolder`, double click `stop.bat to temporarily stop the system.
+8. Replace the contents of the `TTKDFolder/static` folder with the contents in the `TTKDFolder/ttkd_ui/dist`.
+9. Double click `start.bat` inside `TTKDFolder` to restart the application.
+10. The new system brand should now show up when accessing the system
 
 ## Configuring the Content of the Waiver Screen
 Our system allows for martial arts studios to customize the content of the waiver screen during registration. To do so perform the following steps:
