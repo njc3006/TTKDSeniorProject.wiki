@@ -2,7 +2,7 @@ Our system was designed from the ground up to be easily deployable and self-cont
 
 ## Installing the System From a Pre-packaged Release
 Perform the following steps to install our system, perform the following steps:
-1. Download a file called `ttkd-no-data.zip`. This file can be found in our [Latest Release](https://github.com/njc3006/TTKDSeniorProject/releases/tag/11).
+1. Download a file called `ttkd-no-data.zip`. This file can be found in our [Latest Release](https://github.com/njc3006/TTKDSeniorProject/releases/tag/12).
 
 2. Extract this zip file to a directory of your choosing (although we recommend extracting to C:\Users\<your user>). The contents of the zip file will be extracted into a folder called `ttkd-no-data`. You may rename this folder if you want, but the following instructions will assume you've extracted to that directory
 
