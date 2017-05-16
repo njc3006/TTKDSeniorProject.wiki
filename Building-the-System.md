@@ -10,7 +10,7 @@ The build process requires a few dependencies in order to work:
 # Installing the build dependencies
 
 ## Installing Node.JS
-Before the UI can be built, Node.JS, a core dependency must be installed. The latest version can be found [here](https://nodejs.org/en/download/). Follow any on-screen instructions to finish the install process, and you will have Node.JS and NPM installed.
+Before the UI can be built, Node.JS, a core dependency must be installed. The latest version can be found [here](https://nodejs.org/en/download/). Follow any on-screen instructions to finish the install process, and you will have Node.JS and NPM installed. Be sure to install version 6 or greater.
 
 ## Installing Gulp
 With Node.JS and NPM installed, installing Gulp is a relatively straightforward affair. Perform the following actions to install gulp on your machine:
