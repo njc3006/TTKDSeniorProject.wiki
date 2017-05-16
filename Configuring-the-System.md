@@ -42,10 +42,10 @@ To configure this text, perform the following steps:
 ## Configuring the Content of the Waiver Screen
 Our system allows for martial arts studios to customize the content of the waiver screen during registration. To do so perform the following steps:
 
-1. Create a file called `waiver.txt` in the `ttkd_api/static` folder.
+1. Create a file called `waiver.txt` in the `TTKDFolder/static` folder.
 2. Edit the new file so that it contains the text you want.
 3. Be sure to save any changes made.
-4. Rebuild the UI
+4. The next time the registration waiver screen is accessed, you should see the updated waiver text.
 
 **Note:** In order to see any updated text, you may need to clear your browser cache
 
